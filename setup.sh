@@ -279,7 +279,7 @@ next_steps() {
 Next steps
   1. Log out and back in (reboot if Arch upgraded the kernel).
   2. gh auth login
-  3. docker compose up -d        (run in this folder; add --profile redis for Redis)
+  3. docker compose up -d        (run in this folder; for Redis: docker compose --profile redis up -d)
      PostgreSQL: localhost:5432   Mailpit inbox: http://localhost:8025
   4. Payments: put your own TEST keys in .env. Never commit .env.
 STEPS
